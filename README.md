@@ -50,3 +50,10 @@ I also work with Verilog, SystemVerilog, Xilinx Vivado, Cadence Virtuoso, LTspic
 
 - **Innovate Sphere Startup Competition** — First place among 60 startups, with 1,000+ student votes.
 - **Innovation and Startup Activity** — Top three among 47 ideas in a 90-day challenge.
+
+
+## Projects in progress
+
+**TCAD-to-SPICE modeling of a stacked nanosheet CFET.** I’m working on fitting separate nFET and pFET compact models to current–voltage curves from Sentaurus. The circuit-level check will compare the SPICE inverter’s switching threshold and propagation delays with the mixed-mode TCAD results.
+
+**Automation and AI for SystemVerilog RAM verification.** I’m extending my single-port RAM testbench with an AI agent that proposes read and write sequences targeting uncovered functional coverage bins. I’ll compare it with the existing constrained-random generator by counting how many new bins each reaches under the same simulation budget.
