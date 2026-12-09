@@ -26,4 +26,3 @@ The AI comparison has no published winner. The benchmark design holds simulator 
 | Can bounds be verified? | Non-power-of-two depth | Check legal address handling. |
 | Is the comparison fair? | Budget and initial coverage | Match both across generators. |
 
-[Download the review table](results/review.csv).

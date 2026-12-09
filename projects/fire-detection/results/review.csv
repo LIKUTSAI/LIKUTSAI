@@ -1,4 +1,0 @@
-Review question,Evidence to inspect,Interpretation
-Is polarity interpreted correctly?,Synthetic clear and detected states,Confirm the intended mapping.
-Does the alert latch?,State after input clears,Specify reset behavior.
-How is delay defined?,Input transition and output transition,Requires synchronized observations.

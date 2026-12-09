@@ -2,6 +2,8 @@
 
 A solar cell delivers its largest current near short circuit and its largest voltage near open circuit. Its useful operating point lies between the two. This SCAPS-1D study compares CdTe structures and uses the illuminated current–voltage curve to explain how one archived case produces its simulated efficiency.
 
+![Illuminated current–voltage sweep](docs/results.png)
+
 ![Project overview](docs/overview.png)
 
 *Reading an illuminated solar-cell sweep. Original explanatory figure.*
@@ -26,13 +28,12 @@ The archived B0 case gives 1.315676 V open-circuit voltage, 28.89104432 mA/cm² 
 | Where is open circuit? | Sign change in current | Bracket the current zero. |
 | Does power match efficiency? | Voltage times current at MPP | Compare with the solver summary. |
 
-[Download the review table](results/review.csv).
 
 ## Archived B0 result
 
-![Illuminated current–voltage sweep](docs/results.png)
+[Open the full-resolution PNG](docs/results.png)
 
-All 133 voltage–current samples are in [b0-jv.csv](results/b0-jv.csv). Power density is a derived column. Source: c60b0.iv in SCAPS_B0_results.zip, SCAPS 3.3.12.
+The plot uses all 133 voltage–current samples. Source: c60b0.iv in SCAPS_B0_results.zip, SCAPS 3.3.12.
 
 ## Reproduce the numerical summary
 

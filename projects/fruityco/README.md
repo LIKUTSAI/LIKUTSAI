@@ -26,4 +26,3 @@ The public figures are team-level totals reported in the résumé. A weekly volu
 | Was volume evenly distributed? | Dated counts by week | Cannot infer from the total. |
 | Was delivery on time? | Promised and actual handoff | Compare on the same order. |
 
-[Download the review table](results/review.csv).

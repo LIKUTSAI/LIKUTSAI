@@ -2,6 +2,8 @@
 
 A stacked nanosheet CFET puts the nFET and pFET under one gate. This project asks whether adding a ferroelectric layer changes the next logic transition after the input returns to its original bias. The electrical history matters because the output can settle while polarization and gate charge continue evolving.
 
+![Analytical voltage transfer characteristics](docs/results.png)
+
 ![Project overview](docs/overview.png)
 
 *From gate history to inverter delay. Original explanatory figure.*
@@ -26,13 +28,12 @@ The project summary reports an elevated charge over at least 20 ns and up to 42%
 | How is delay extracted? | Paired input and output crossing times | Requires a transient trace. |
 | When is ring period usable? | Repeated like-direction crossings | Exclude the startup interval. |
 
-[Download the review table](results/review.csv).
 
 ## Analytical scenario A
 
-![Analytical voltage transfer characteristics](docs/results.png)
+[Open the full-resolution PNG](docs/results.png)
 
-[Full 81-point paired sweep](results/inverter-vtc.csv). Source: complementary_inverter_vtc.csv in the V3.2 analytical archive, VDD = 0.7 V. The curves overlap closely at this scale. They represent modeled static behavior.
+The plot pairs the two curves at all 81 input voltages. Source: complementary_inverter_vtc.csv in the V3.2 analytical archive, VDD = 0.7 V. The curves overlap closely at this scale. They represent modeled static behavior.
 
 ## Reproduce the numerical summary
 

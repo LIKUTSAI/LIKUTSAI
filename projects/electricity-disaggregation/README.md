@@ -26,4 +26,3 @@ The documented implementation used Python, TensorFlow/Keras, Pandas, NumPy and F
 | What measures error? | Per-appliance MAE in watts | Keep appliance identities intact. |
 | Can a bill be reproduced? | Energy, tariff and period | Show assumptions with the estimate. |
 
-[Download the review table](results/review.csv).

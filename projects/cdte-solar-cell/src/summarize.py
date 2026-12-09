@@ -1,9 +1,7 @@
 from pathlib import Path
-import csv
+import json
 
-path = Path(__file__).resolve().parents[1] / "results" / "b0-jv.csv"
-with path.open(newline="") as data:
-    rows = list(csv.DictReader(data))
+rows = json.loads(Path(__file__).with_name("samples.json").read_text())
 
 peak = max(rows, key=lambda r: float(r['power_mW_cm2']))
 print('Sweep points:', len(rows))

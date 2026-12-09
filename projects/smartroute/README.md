@@ -26,4 +26,3 @@ The project record supports the product design and commercial planning work. No 
 | Does location add context? | Route and stop assignment | Inspect trip-level matching. |
 | What supports expansion? | Pilot adoption and service costs | Compare with commercial assumptions. |
 
-[Download the review table](results/review.csv).

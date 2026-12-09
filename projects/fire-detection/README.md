@@ -26,4 +26,3 @@ The available project record supplies the title and a concept, with no original 
 | Does the alert latch? | State after input clears | Specify reset behavior. |
 | How is delay defined? | Input transition and output transition | Requires synchronized observations. |
 
-[Download the review table](results/review.csv).

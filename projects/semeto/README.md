@@ -26,4 +26,3 @@ The résumé records event management, scheduling, external registration and pay
 | Can status be reconciled? | Organizer and participant views | Match registration and payment. |
 | Does a refresh duplicate entry? | Repeated view after confirmation | Expect one recorded registration. |
 
-[Download the review table](results/review.csv).

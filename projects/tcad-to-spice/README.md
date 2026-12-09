@@ -26,4 +26,3 @@ Current status is in progress. There is no verified fitted card or circuit-delay
 | Is transient loading matched? | Supply, capacitance and slew | Fix these before timing. |
 | Are parameters identifiable? | Sensitivity to alternative fits | Inspect more than aggregate error. |
 
-[Download the review table](results/review.csv).

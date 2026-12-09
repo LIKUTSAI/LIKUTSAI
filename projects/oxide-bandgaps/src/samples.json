@@ -1,0 +1,9 @@
+[
+  {"model": "CatBoost", "mean_cross_validation_R2_reported_in_table_2": "0.9036"},
+  {"model": "LightGBM", "mean_cross_validation_R2_reported_in_table_2": "0.898"},
+  {"model": "XGBoost", "mean_cross_validation_R2_reported_in_table_2": "0.891"},
+  {"model": "Random Forest", "mean_cross_validation_R2_reported_in_table_2": "0.887"},
+  {"model": "Decision Tree", "mean_cross_validation_R2_reported_in_table_2": "0.860"},
+  {"model": "Gradient Boosting", "mean_cross_validation_R2_reported_in_table_2": "0.852"},
+  {"model": "AdaBoost", "mean_cross_validation_R2_reported_in_table_2": "0.736"}
+]

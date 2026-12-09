@@ -26,4 +26,3 @@ The internship was a study of telecom operations and architectures. The training
 | What does multiplexing add? | Multiple logical channels | Separate payload from framing. |
 | What does the internship establish? | Training topics and dates | Distinguish study from deployment. |
 
-[Download the review table](results/review.csv).

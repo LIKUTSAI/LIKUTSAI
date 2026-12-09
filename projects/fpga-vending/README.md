@@ -26,4 +26,3 @@ The project description identifies the FPGA, RTL language and finite-state imple
 | What happens below price? | One item with insufficient credit | Stock must remain intact. |
 | Can stock underflow? | Second request after final sale | Block a sold-out sale. |
 
-[Download the review table](results/review.csv).

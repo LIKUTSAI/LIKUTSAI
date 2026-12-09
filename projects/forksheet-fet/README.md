@@ -26,4 +26,3 @@ The project record identifies the simulator, 12 nm geometry, temperature range a
 | What defines threshold? | Current criterion and normalization | Use one definition across runs. |
 | What supports circuit behavior? | Inverter response | Track a circuit metric separately. |
 
-[Download the review table](results/review.csv).

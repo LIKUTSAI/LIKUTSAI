@@ -1,9 +1,7 @@
 from pathlib import Path
-import csv
+import json
 
-path = Path(__file__).resolve().parents[1] / "results" / "inverter-vtc.csv"
-with path.open(newline="") as data:
-    rows = list(csv.DictReader(data))
+rows = json.loads(Path(__file__).with_name("samples.json").read_text())
 
 sample = min(rows, key=lambda r: abs(float(r['input_V']) - 0.35))
 print('Paired sweep points:', len(rows))
