@@ -6,6 +6,8 @@ I study Electronics and Communication Engineering at NIT Warangal, specializing 
 
 ## Semiconductor device simulations
 
+[Browse all project folders](https://github.com/LIKUTSAI/LIKUTSAI/tree/main/projects) · [CdTe results](https://github.com/LIKUTSAI/LIKUTSAI/tree/main/projects/cdte-solar-cell) · [CFET results](https://github.com/LIKUTSAI/LIKUTSAI/tree/main/projects/nc-cfet) · [Literature notes](https://github.com/LIKUTSAI/LIKUTSAI/blob/main/literature.md)
+
 **Negative-capacitance CFET circuits · Synopsys Sentaurus TCAD.** I simulated a stacked nanosheet CMOS inverter with an nFET above a pFET under a shared gate. I compared devices with and without a ferroelectric gate layer, tracking polarization and gate charge after an input pulse. I also compared inverter switching delays and five-stage ring oscillator periods to study how the gate stack affects circuit timing.
 
 **12 nm forksheet FET · Synopsys Sentaurus TCAD.** During my research internship at NIT Warangal (February–April 2026), I modeled an HfO₂-based gate stack using a temperature-dependent Landau model. I swept temperature from 200 to 600 K and examined drain-current curves, threshold voltage and inverter response.
