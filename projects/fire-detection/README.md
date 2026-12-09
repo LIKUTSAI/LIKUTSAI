@@ -3,6 +3,13 @@
 An electronics project in my portfolio. The public project record currently identifies the project by title. Sensor selection, alarm behavior and test measurements remain undocumented here.
 
 
-## Build reference
+## Concept diagram
 
-[Fire Detection System Using Flame Sensor and Arduino](https://how2electronics.com/fire-detection-system-using-flame-sensor-arduino/)
+```mermaid
+flowchart TD
+    A[Flame sensor] --> B[Arduino samples signal]
+    B --> C{Alarm threshold reached?}
+    C -->|Yes| D[Activate alert]
+    C -->|No| E[Continue monitoring]
+    E --> B
+```
