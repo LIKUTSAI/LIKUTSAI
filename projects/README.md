@@ -1,22 +1,28 @@
-# Project directory
+# Likhith Sai | Engineering portfolio
 
-Start with the [CdTe solar-cell sweep](cdte-solar-cell/) for an illuminated J–V curve and its CSV, or the [NC-CFET study](nc-cfet/) for an analytical inverter curve and a summary of the transient work.
+Electronics and Communication Engineering · VLSI Design & Technology · NIT Warangal
+
+## Featured results
+
+![CdTe B0 sweep](cdte-solar-cell/docs/results.png)
+
+The [CdTe study](cdte-solar-cell/) includes the 133-point illuminated sweep, simulation conditions and a reproducible maximum-power check. The [NC-CFET study](nc-cfet/) pairs the analytical inverter curves at 81 gate biases. The [oxide bandgap study](oxide-bandgaps/) identifies the provenance of its seven-model literature comparison.
 
 ## Projects and experience
 
-- [CdTe thin-film solar cell](https://github.com/LIKUTSAI/LIKUTSAI/tree/main/projects/cdte-solar-cell)
-- [Negative-capacitance CFET inverter and ring oscillator](https://github.com/LIKUTSAI/LIKUTSAI/tree/main/projects/nc-cfet)
-- [12 nm HfO₂ forksheet FET](https://github.com/LIKUTSAI/LIKUTSAI/tree/main/projects/forksheet-fet)
-- [TCAD-to-SPICE compact model extraction](https://github.com/LIKUTSAI/LIKUTSAI/tree/main/projects/tcad-to-spice)
-- [AI-assisted SystemVerilog RAM verification](https://github.com/LIKUTSAI/LIKUTSAI/tree/main/projects/ram-verification)
-- [Appliance energy and electricity cost](https://github.com/LIKUTSAI/LIKUTSAI/tree/main/projects/electricity-disaggregation)
-- [Oxide bandgap prediction](https://github.com/LIKUTSAI/LIKUTSAI/tree/main/projects/oxide-bandgaps)
-- [FPGA vending machine](https://github.com/LIKUTSAI/LIKUTSAI/tree/main/projects/fpga-vending)
-- [Arduino line follower](https://github.com/LIKUTSAI/LIKUTSAI/tree/main/projects/line-follower)
-- [Fire detection system](https://github.com/LIKUTSAI/LIKUTSAI/tree/main/projects/fire-detection)
-- [FruityCo](https://github.com/LIKUTSAI/LIKUTSAI/tree/main/projects/fruityco)
-- [SmartRoute](https://github.com/LIKUTSAI/LIKUTSAI/tree/main/projects/smartroute)
-- [Semeto](https://github.com/LIKUTSAI/LIKUTSAI/tree/main/projects/semeto)
-- [BSNL industrial internship](https://github.com/LIKUTSAI/LIKUTSAI/tree/main/projects/bsnl-internship)
+- [Negative-capacitance CFET inverter and ring oscillator](nc-cfet/)
+- [CdTe thin-film solar cell](cdte-solar-cell/)
+- [12 nm HfO₂ forksheet FET](forksheet-fet/)
+- [TCAD-to-SPICE compact model extraction](tcad-to-spice/)
+- [AI-assisted SystemVerilog RAM verification](ram-verification/)
+- [Appliance energy and electricity cost](electricity-disaggregation/)
+- [Oxide bandgap prediction](oxide-bandgaps/)
+- [FPGA vending machine](fpga-vending/)
+- [Fire detection system](fire-detection/)
+- [FruityCo](fruityco/)
+- [SmartRoute](smartroute/)
+- [Semeto](semeto/)
+- [BSNL industrial internship](bsnl-internship/)
+- [Arduino line follower](line-follower/)
 
-[Annotated literature and technical references](https://github.com/LIKUTSAI/LIKUTSAI/blob/main/literature.md)
+[Annotated literature](literature.md)

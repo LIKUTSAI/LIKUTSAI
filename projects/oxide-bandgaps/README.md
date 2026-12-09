@@ -1,31 +1,39 @@
 # Oxide bandgap prediction
 
-I trained a regression model using material-property features and semiconductor oxide bandgaps from the Materials Project. The reported evaluation score was **R² ≈ 0.90**. R² measures the fraction of target variance explained on the evaluation data. To interpret the magnitude of individual errors, a parity plot would require the actual and predicted bandgap for each held-out material.
+The project uses Materials Project descriptors to estimate semiconductor oxide bandgaps. A regression score alone does not identify which materials are difficult to predict. The technical questions are how the evaluation was split, where individual residuals are large, and whether the learned relationships remain useful when screening candidate materials.
 
-**Tools** · Python, feature engineering and regression.
+![Project overview](docs/overview.png)
 
+*Interpreting an oxide bandgap benchmark. Original explanatory figure.*
 
-## Literature benchmark: seven models on 3,107 oxides
+## Design and method
 
-Radha Bayya and colleagues at NIT Warangal studied oxide bandgaps for electric arc furnace material screening. They filtered more than 26,000 entries to 3,107 samples. Table 2 reports CatBoost at a mean five-fold R² of 0.9036, followed by LightGBM at 0.898 and XGBoost at 0.891. The chart below uses their tabulated scores. My project’s separately reported score is approximately 0.90; a direct comparison would require matching the dataset and evaluation splits.
+The résumé reports an evaluation R² of approximately 0.90. Separately, Radha Bayya and colleagues at NIT Warangal report a seven-model literature comparison on 3,107 oxide samples in their supplied manuscript. The chart and CSV in this folder reproduce the numerical entries of their Table 2. The two evaluations have distinct provenance.
 
-```mermaid
-xychart-beta
-    title "Mean five-fold R² reported in Table 2"
-    x-axis [AdaBoost, GradientBoosting, DecisionTree, RandomForest, XGBoost, LightGBM, CatBoost]
-    y-axis "R²" 0 --> 1
-    bar [0.736, 0.852, 0.860, 0.887, 0.891, 0.898, 0.9036]
-```
+## Worked example
 
-[Download the seven scores as CSV](reference-model-scores.csv)
+In the reference table CatBoost reaches 0.9036 and LightGBM 0.898. Their difference is 0.0056 in mean R². Deciding whether that gap is repeatable would require the fold-level paired scores and split protocol. Ranking the reported means answers a narrower question than claiming a consistent advantage across datasets.
 
-### Reading the study’s figures
+## Reading the evidence
 
-| Figures | What to look for |
-|---|---|
-| 2–3 · Distributions and parity | Compare feature distributions between training and test sets. In the parity plots, distance from the diagonal shows the prediction error for an individual material. |
-| 4–5 · Cross-validation | Fold-by-fold spread helps interpret the small differences between leading model averages. |
-| 6 · SHAP | Feature contributions explain how individual predictions shift relative to the model baseline. |
-| 7 · Pareto screening | The authors balance a wide bandgap with low formation energy and low energy above the hull when selecting candidates. |
+Prediction, explanation and screening answer different questions. A parity plot shows how far each prediction lies from its target. SHAP attributes changes in model output to inputs. Pareto screening keeps candidates with useful trade-offs between bandgap, formation energy and energy above hull. A candidate on such a frontier still requires physical validation for an intended application.
 
-**Source** · Radha Bayya et al., *Predictive Modeling and Multi-Criteria Optimization of Oxide Materials for Electric Arc Furnace Applications Using Machine Learning*, Table 2 and Figures 2–7, from the supplied manuscript.
+## Review and verification
+
+| Question | Evidence to inspect | Interpretation |
+|---|---|---|
+| Whose scores are plotted? | Bayya et al., Table 2 | Literature benchmark. |
+| What is the project score? | Résumé-reported R² about 0.90 | Separate evaluation. |
+| Can points be reconstructed? | Held-out targets and predictions | Required for a project parity plot. |
+
+[Download the review table](results/review.csv).
+
+## Literature comparison
+
+![Mean R squared across seven models](docs/results.png)
+
+[Reference scores](results/reference-model-scores.csv). Source: Radha Bayya et al., *Predictive Modeling and Multi-Criteria Optimization of Oxide Materials for Electric Arc Furnace Applications Using Machine Learning*, Table 2. The graphic was drawn from reported means.
+
+## Reproduce the numerical summary
+
+Run `python3 src/summarize.py` from this project folder. The script uses the standard library. [Captured output](results/summary.txt).

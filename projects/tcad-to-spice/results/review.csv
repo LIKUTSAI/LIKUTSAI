@@ -1,0 +1,4 @@
+Review question,Evidence to inspect,Interpretation
+Did the fit generalize?,Withheld bias curves,Compare residuals by region.
+Is transient loading matched?,"Supply, capacitance and slew",Fix these before timing.
+Are parameters identifiable?,Sensitivity to alternative fits,Inspect more than aggregate error.

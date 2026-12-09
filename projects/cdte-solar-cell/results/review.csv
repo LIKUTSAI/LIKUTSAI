@@ -1,0 +1,4 @@
+Review question,Evidence to inspect,Interpretation
+Is the sign consistent?,Positive current at zero bias,Use the export convention.
+Where is open circuit?,Sign change in current,Bracket the current zero.
+Does power match efficiency?,Voltage times current at MPP,Compare with the solver summary.

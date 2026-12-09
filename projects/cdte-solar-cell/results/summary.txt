@@ -1,0 +1,3 @@
+Sweep points: 133
+Sampled maximum power (mW/cm²): 34.019874599999994
+Sampled maximum-power voltage (V): 1.2

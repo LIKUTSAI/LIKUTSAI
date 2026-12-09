@@ -1,0 +1,4 @@
+Review question,Evidence to inspect,Interpretation
+Is time aligned?,Aggregate and appliance timestamps,Inspect offsets and gaps.
+What measures error?,Per-appliance MAE in watts,Keep appliance identities intact.
+Can a bill be reproduced?,"Energy, tariff and period",Show assumptions with the estimate.

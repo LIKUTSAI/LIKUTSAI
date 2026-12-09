@@ -1,0 +1,4 @@
+Paired sweep points: 81
+Input voltage (V): 0.35
+MOS output (V): 0.061455508583458135
+FE-MOS output (V): 0.0610517589142546

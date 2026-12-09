@@ -1,0 +1,4 @@
+Review question,Evidence to inspect,Interpretation
+Is write-first observed?,Write-cycle monitor record,Compare with the new data.
+Can bounds be verified?,Non-power-of-two depth,Check legal address handling.
+Is the comparison fair?,Budget and initial coverage,Match both across generators.

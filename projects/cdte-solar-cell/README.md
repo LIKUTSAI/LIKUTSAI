@@ -1,25 +1,39 @@
 # CdTe thin-film solar cell
 
-How does the simulated cell deliver power as the terminal voltage rises? SCAPS-1D case B0 was run at 300 K under 100 mW/cm² AM1.5G illumination. Current is positive when leaving the left contact.
+A solar cell delivers its largest current near short circuit and its largest voltage near open circuit. Its useful operating point lies between the two. This SCAPS-1D study compares CdTe structures and uses the illuminated current–voltage curve to explain how one archived case produces its simulated efficiency.
 
-| B0 simulation output | Value |
-|---|---:|
-| Open-circuit voltage | 1.315676 V |
-| Short-circuit current density | 28.8910 mA/cm² |
-| Fill factor | 89.5273% |
-| Power conversion efficiency | 34.0304% |
-| Maximum-power point | 1.204561 V, 28.2513 mA/cm² |
+![Project overview](docs/overview.png)
 
-The current stays near its short-circuit value until the knee. Multiplying voltage by current density at the maximum-power point gives 34.03 mW/cm². The profile’s 32.36% figure refers to another configuration. Both efficiencies are simulation outputs.
+*Reading an illuminated solar-cell sweep. Original explanatory figure.*
 
-```mermaid
-xychart-beta
-    title "SCAPS B0 illuminated J–V sweep"
-    x-axis "Voltage (V)" [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2, 1.3]
-    y-axis "Current density (mA/cm²)" 0 --> 32
-    line [28.891,28.891,28.891,28.891,28.891,28.891,28.891,28.891,28.891,28.891,28.891,28.878,28.350,10.914]
-```
+## Design and method
 
-[Selected sweep points, including the zero crossing](b0-jv.csv) · [Literature notes](../../literature.md)
+The B0 case uses 300 K and 100 mW/cm² illumination. The export defines positive current as current leaving the left contact, so output power density in the generating quadrant is voltage times current density. Inspect the entire knee before interpreting efficiency. Two cells with similar endpoints can have different fill factors and maximum power.
 
-Source: SCAPS 3.3.12 export `c60b0.iv` in the B0 results archive. The graph samples every 0.1 V through 1.3 V.
+## Worked example
+
+The solver reports a maximum-power voltage of 1.204561 V and current density of 28.25132479 mA/cm². Their product is approximately 34.03 mW/cm². Dividing by the incident 100 mW/cm² gives about 34.03% efficiency. Choosing the largest sampled product instead gives a grid approximation to the solver’s reported operating point.
+
+## Reading the evidence
+
+The archived B0 case gives 1.315676 V open-circuit voltage, 28.89104432 mA/cm² short-circuit current density and 89.5273% fill factor. The 32.36% in the résumé belongs to a different configuration. Optical inputs, interface assumptions and recombination settings must be identified before comparing either figure to a fabricated device.
+
+## Review and verification
+
+| Question | Evidence to inspect | Interpretation |
+|---|---|---|
+| Is the sign consistent? | Positive current at zero bias | Use the export convention. |
+| Where is open circuit? | Sign change in current | Bracket the current zero. |
+| Does power match efficiency? | Voltage times current at MPP | Compare with the solver summary. |
+
+[Download the review table](results/review.csv).
+
+## Archived B0 result
+
+![Illuminated current–voltage sweep](docs/results.png)
+
+All 133 voltage–current samples are in [b0-jv.csv](results/b0-jv.csv). Power density is a derived column. Source: c60b0.iv in SCAPS_B0_results.zip, SCAPS 3.3.12.
+
+## Reproduce the numerical summary
+
+Run `python3 src/summarize.py` from this project folder. The script uses the standard library. [Captured output](results/summary.txt).

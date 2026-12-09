@@ -1,0 +1,8 @@
+model,mean_cross_validation_R2_reported_in_table_2
+CatBoost,0.9036
+LightGBM,0.898
+XGBoost,0.891
+Random Forest,0.887
+Decision Tree,0.860
+Gradient Boosting,0.852
+AdaBoost,0.736

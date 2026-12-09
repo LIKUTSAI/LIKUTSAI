@@ -1,0 +1,4 @@
+Review question,Evidence to inspect,Interpretation
+Which sweep is comparable?,Temperature and terminal bias,Match all but the swept variable.
+What defines threshold?,Current criterion and normalization,Use one definition across runs.
+What supports circuit behavior?,Inverter response,Track a circuit metric separately.

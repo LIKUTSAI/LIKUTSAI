@@ -1,19 +1,39 @@
 # Negative-capacitance CFET inverter and ring oscillator
 
-The Sentaurus project tracks how a ferroelectric gate stack changes polarization, gate charge and inverter timing. The transient comparison uses written and reference states. In the reported runs, an input pulse left a charge difference for at least 20 ns and the output rise was up to 42% slower. These figures describe the simulated cases.
+A stacked nanosheet CFET puts the nFET and pFET under one gate. This project asks whether adding a ferroelectric layer changes the next logic transition after the input returns to its original bias. The electrical history matters because the output can settle while polarization and gate charge continue evolving.
 
-### Companion analytical result
+![Project overview](docs/overview.png)
 
-The V3.2 analytical archive contains a 0.7 V complementary inverter sweep. In assumed scenario A, the FE–MOS output falls from 0.69814 V at an input of 0.2625 V to 0.06105 V at 0.35 V. This illustrates the static transition. A DC sweep alone cannot establish retention time or propagation delay.
+*From gate history to inverter delay. Original explanatory figure.*
 
-```mermaid
-xychart-beta
-    title "Analytical FE–MOS inverter · scenario A"
-    x-axis "Input voltage (V)" [0,0.0875,0.175,0.2625,0.35,0.4375,0.525,0.6125,0.70]
-    y-axis "Output voltage (V)" 0 --> 0.7
-    line [0.7,0.7,0.69996,0.69814,0.06105,0.00029,0.00001,0,0]
-```
+## Design and method
 
-[Selected analytical points](inverter-vtc.csv) · [Literature notes](../../literature.md)
+The comparison uses a conventional CFET as a baseline and examines the ferroelectric device after a write pulse. Hold the supply, input edge, load and delay definition fixed. Compare the rising and falling output separately. The pFET charges the output on a rising edge, so averaging both edges can hide a pull-up penalty. For a ring oscillator, extract the period between like crossings after startup.
 
-Source: every tenth point from scenario A in the V3.2 analytical export `complementary_inverter_vtc.csv`. Outputs rounded to five decimal places.
+## Worked example
+
+At a 0.7 V supply the midpoint is 0.35 V. In analytical scenario A the swept input reaches that voltage when the FE–MOS output is about 0.061 V. This is a static output sample. A delay measurement would require two timestamps from the same transient, such as the falling input crossing 0.35 V and the subsequent rising output crossing 0.35 V.
+
+## Reading the evidence
+
+The project summary reports an elevated charge over at least 20 ns and up to 42% slower output rise in the simulated cases. The numerical files here come from the separate V3.2 analytical model. Its transfer curve illustrates switching behavior; it cannot reproduce a time-domain retention interval. The raw transient waveforms for those two reported observations are outside this package.
+
+## Review and verification
+
+| Question | Evidence to inspect | Interpretation |
+|---|---|---|
+| What does the archive show? | DC input and output samples | Read the transfer transition. |
+| How is delay extracted? | Paired input and output crossing times | Requires a transient trace. |
+| When is ring period usable? | Repeated like-direction crossings | Exclude the startup interval. |
+
+[Download the review table](results/review.csv).
+
+## Analytical scenario A
+
+![Analytical voltage transfer characteristics](docs/results.png)
+
+[Full 81-point paired sweep](results/inverter-vtc.csv). Source: complementary_inverter_vtc.csv in the V3.2 analytical archive, VDD = 0.7 V. The curves overlap closely at this scale. They represent modeled static behavior.
+
+## Reproduce the numerical summary
+
+Run `python3 src/summarize.py` from this project folder. The script uses the standard library. [Captured output](results/summary.txt).
