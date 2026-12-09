@@ -8,13 +8,4 @@ The Arduino Uno reads infrared sensors and drives two DC motors through a motor 
 
 ## Control diagram
 
-```mermaid
-flowchart TD
-    A[Infrared sensors] --> B[Arduino Uno]
-    B --> C[Motor driver]
-    C --> D[Left motor]
-    C --> E[Right motor]
-    D --> F[Robot turns on track]
-    E --> F
-    F -->|New line position| A
-```
+![Line follower control loop](diagram.svg)
