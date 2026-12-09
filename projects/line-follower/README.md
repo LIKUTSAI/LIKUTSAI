@@ -6,7 +6,15 @@ The Arduino Uno reads infrared sensors and drives two DC motors through a motor 
 
 
 
-## Build reference
+## Control diagram
 
-
-[Line Follower Robot Using Arduino Uno](https://projecthub.arduino.cc/jrachana/line-follower-robot-using-arduino-uno-59356d)
+```mermaid
+flowchart TD
+    A[Infrared sensors] --> B[Arduino Uno]
+    B --> C[Motor driver]
+    C --> D[Left motor]
+    C --> E[Right motor]
+    D --> F[Robot turns on track]
+    E --> F
+    F -->|New line position| A
+```
