@@ -1,8 +1,22 @@
 # Likhith Sai
 
-I study Electronics and Communication Engineering at NIT Warangal, specializing in VLSI Design & Technology (B.Tech, 2027). My projects range from estimating the cost of running individual appliances to coordinating a student venture that delivered 200+ orders in eight weeks.
+I study Electronics and Communication Engineering at NIT Warangal, specializing in VLSI Design & Technology (B.Tech, 2027). I use device simulations to study how transistor behavior affects logic circuits. I also build FPGA controllers and train machine learning models for energy and semiconductor materials.
 
 [Connect on LinkedIn](https://www.linkedin.com/in/likhith-sai-i-a933a5377/)
+
+## Semiconductor device simulations
+
+**Negative-capacitance CFET circuits · Synopsys Sentaurus TCAD.** I simulated a stacked nanosheet CMOS inverter with an nFET above a pFET under a shared gate. I compared devices with and without a ferroelectric gate layer, tracking polarization and gate charge after an input pulse. I also compared inverter switching delays and five-stage ring oscillator periods to study how the gate stack affects circuit timing.
+
+**12 nm forksheet FET · Synopsys Sentaurus TCAD.** During my research internship at NIT Warangal (February–April 2026), I modeled an HfO₂-based gate stack using a temperature-dependent Landau model. I swept temperature from 200 to 600 K and examined drain-current curves, threshold voltage and inverter response.
+
+**CdTe thin-film solar cell · SCAPS-1D.** I varied layer thicknesses and compared device structures using current–voltage curves, quantum efficiency and fill factor. One optimized configuration reached a simulated power conversion efficiency of 32.36%.
+
+## FPGA and embedded projects
+
+- **Smart vending machine** — I implemented a finite-state machine in Verilog on a Nexys 4 DDR FPGA. It handles product selection, customization, payment and inventory.
+- **Arduino line follower** — I used infrared sensors to detect the line and an Arduino Uno to adjust the DC motors through a motor driver.
+- **Fire detection system**
 
 ## Machine learning
 
@@ -27,6 +41,10 @@ I used material properties from the Materials Project to predict oxide bandgaps.
 ## Electronics and digital design
 
 I also work with Verilog, SystemVerilog, Xilinx Vivado, Cadence Virtuoso, LTspice and MATLAB.
+
+## Telecom internship
+
+**Industrial Intern · BSNL, Vijayawada · May–June 2026.** I studied how voice channels share a transmission link through PCM multiplexing, how digital switches route calls, and how optical fiber carries traffic between network nodes. I also examined the radio access technologies used in GSM, CDMA and 3G networks.
 
 ## Recognition
 
