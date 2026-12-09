@@ -5,11 +5,4 @@ An electronics project in my portfolio. The public project record currently iden
 
 ## Concept diagram
 
-```mermaid
-flowchart TD
-    A[Flame sensor] --> B[Arduino samples signal]
-    B --> C{Alarm threshold reached?}
-    C -->|Yes| D[Activate alert]
-    C -->|No| E[Continue monitoring]
-    E --> B
-```
+![Flame detection concept](diagram.svg)
